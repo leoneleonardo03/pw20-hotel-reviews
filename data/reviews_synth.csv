@@ -1,0 +1,401 @@
+id,title,body,department,sentiment
+1,Accoglienza cordiale,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive
+2,Gestione efficiente,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+3,Informazioni chiare,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+4,Accoglienza cordiale,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+5,Smistamento puntuale,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive
+6,Registrazione veloce,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive
+7,Check-in rapido,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive
+8,Informazioni chiare,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+9,Smistamento puntuale,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+10,Check-in rapido,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+11,Informazioni chiare,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+12,Smistamento puntuale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+13,Informazioni chiare,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+14,Gestione efficiente,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+15,Check-in rapido,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+16,Personale disponibile,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+17,Registrazione veloce,Consegna chiavi puntuale e spiegazioni utili sui servizi.,Reception,positive
+18,Gestione efficiente,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+19,Informazioni chiare,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+20,Cortesia al banco,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive
+21,Accoglienza cordiale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+22,Accoglienza cordiale,Consegna chiavi puntuale e spiegazioni utili sui servizi.,Reception,positive
+23,Cortesia al banco,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+24,Gestione efficiente,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+25,Check-in rapido,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+26,Assistenza immediata,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+27,Accoglienza cordiale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+28,Accoglienza cordiale,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+29,Gestione efficiente,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+30,Cortesia al banco,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+31,Informazioni chiare,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+32,Accoglienza cordiale,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive
+33,Informazioni chiare,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+34,Gestione efficiente,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive
+35,Informazioni chiare,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+36,Accoglienza cordiale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+37,Gestione efficiente,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+38,Cortesia al banco,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+39,Cortesia al banco,Consegna chiavi puntuale e spiegazioni utili sui servizi.,Reception,positive
+40,Informazioni chiare,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+41,Gestione efficiente,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+42,Accoglienza cordiale,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+43,Personale disponibile,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+44,Informazioni chiare,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+45,Assistenza immediata,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+46,Gestione efficiente,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+47,Smistamento puntuale,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+48,Cortesia al banco,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+49,Check-in rapido,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+50,Check-in rapido,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+51,Cortesia al banco,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+52,Gestione efficiente,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive
+53,Informazioni chiare,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+54,Cortesia al banco,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+55,Assistenza immediata,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+56,Assistenza immediata,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+57,Gestione efficiente,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+58,Informazioni chiare,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+59,Smistamento puntuale,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+60,Gestione efficiente,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive
+61,Registrazione veloce,"Attesa minima, ottima organizzazione del front office.",Reception,positive
+62,Registrazione veloce,Consegna chiavi puntuale e spiegazioni utili sui servizi.,Reception,positive
+63,Informazioni chiare,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+64,Smistamento puntuale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive
+65,Accoglienza cordiale,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+66,Check-in rapido,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive
+67,Accoglienza cordiale,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive
+68,Accoglienza fredda,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+69,Attesa eccessiva,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+70,Code al banco,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative
+71,Attesa eccessiva,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+72,Front office impreparato,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+73,Gestione disorganizzata,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+74,Check-in lento,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative
+75,Code al banco,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative
+76,Gestione disorganizzata,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+77,Errore nell'assegnazione,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative
+78,Gestione disorganizzata,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative
+79,Accoglienza fredda,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative
+80,Check-in lento,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative
+81,Gestione disorganizzata,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+82,Accoglienza fredda,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+83,Code al banco,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+84,Gestione disorganizzata,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+85,Informazioni confuse,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+86,Errore nell'assegnazione,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+87,Accoglienza fredda,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+88,Check-in lento,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+89,Errore nell'assegnazione,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative
+90,Check-in lento,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative
+91,Errore nell'assegnazione,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+92,Gestione disorganizzata,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+93,Check-in lento,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+94,Code al banco,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative
+95,Front office impreparato,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+96,Code al banco,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+97,Accoglienza fredda,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+98,Front office impreparato,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+99,Accoglienza fredda,Scarso coordinamento in reception e tempi dilatati.,Reception,negative
+100,Attesa eccessiva,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+101,Informazioni confuse,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative
+102,Gestione disorganizzata,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative
+103,Errore nell'assegnazione,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative
+104,Front office impreparato,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative
+105,Informazioni confuse,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+106,Code al banco,Scarso coordinamento in reception e tempi dilatati.,Reception,negative
+107,Check-in lento,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+108,Informazioni confuse,Stanza assegnata non conforme e cambio tardivo.,Reception,negative
+109,Informazioni confuse,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative
+110,Code al banco,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative
+111,Check-in lento,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+112,Code al banco,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative
+113,Errore nell'assegnazione,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative
+114,Informazioni confuse,Scarso coordinamento in reception e tempi dilatati.,Reception,negative
+115,Front office impreparato,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+116,Accoglienza fredda,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative
+117,Front office impreparato,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+118,Front office impreparato,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+119,Attesa eccessiva,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+120,Code al banco,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative
+121,Attesa eccessiva,Scarso coordinamento in reception e tempi dilatati.,Reception,negative
+122,Attesa eccessiva,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative
+123,Front office impreparato,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+124,Check-in lento,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative
+125,Code al banco,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative
+126,Attesa eccessiva,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative
+127,Errore nell'assegnazione,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+128,Code al banco,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+129,Informazioni confuse,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+130,Front office impreparato,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+131,Attesa eccessiva,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative
+132,Gestione disorganizzata,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative
+133,Informazioni confuse,Poca attenzione al cliente e toni sbrigativi.,Reception,negative
+134,Biancheria in ordine,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+135,Biancheria in ordine,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+136,Camera pulita,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+137,Igiene curata,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+138,Superfici brillanti,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+139,Bagno impeccabile,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+140,Superfici brillanti,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+141,Pulizie puntuali,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+142,Camera pulita,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+143,Stanza profumata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+144,Stanza profumata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+145,Bagno impeccabile,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+146,Igiene curata,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive
+147,Igiene curata,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+148,Camera pulita,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive
+149,Riassetto accurato,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+150,Camera pulita,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+151,Bagno impeccabile,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+152,Pulizie puntuali,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+153,Biancheria in ordine,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+154,Biancheria in ordine,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+155,Biancheria in ordine,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive
+156,Igiene curata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+157,Biancheria in ordine,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+158,Igiene curata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+159,Camera pulita,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+160,Biancheria in ordine,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+161,Riassetto accurato,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive
+162,Igiene curata,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive
+163,Riassetto accurato,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+164,Stanza profumata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+165,Pulizie puntuali,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive
+166,Stanza profumata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+167,Riassetto accurato,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+168,Camera pulita,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+169,Biancheria in ordine,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+170,Igiene curata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+171,Stanza profumata,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+172,Riassetto accurato,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+173,Igiene curata,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive
+174,Stanza profumata,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+175,Bagno impeccabile,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+176,Stanza profumata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+177,Camera pulita,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive
+178,Stanza profumata,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive
+179,Biancheria in ordine,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+180,Stanza profumata,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+181,Biancheria in ordine,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive
+182,Pulizie puntuali,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive
+183,Stanza profumata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+184,Igiene curata,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive
+185,Riassetto accurato,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+186,Stanza profumata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+187,Bagno impeccabile,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive
+188,Camera pulita,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+189,Superfici brillanti,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive
+190,Camera pulita,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+191,Riassetto accurato,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+192,Stanza profumata,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive
+193,Bagno impeccabile,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+194,Superfici brillanti,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+195,Camera pulita,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+196,Biancheria in ordine,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive
+197,Pulizie puntuali,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive
+198,Camera pulita,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive
+199,Pulizie puntuali,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive
+200,Pulizie puntuali,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive
+201,Biancheria non pulita,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+202,Bagni sporchi da pulire,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+203,Camera da ripulire,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+204,Cestino non svuotato,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative
+205,Igiene scarsa,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative
+206,Sanitari da pulire,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative
+207,Camera da ripulire,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative
+208,Residui in bagno,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+209,Bagni sporchi da pulire,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative
+210,Igiene scarsa,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+211,Cestino non svuotato,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+212,Biancheria non pulita,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative
+213,Pulizia inadeguata,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+214,Bagni sporchi da pulire,"Asciugamani con aloni, lenzuola non ben pulite.",Housekeeping,negative
+215,Camera da ripulire,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+216,Cattivo odore in bagno,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+217,Biancheria non pulita,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+218,Camera da ripulire,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative
+219,Cestino non svuotato,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+220,Sanitari da pulire,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+221,Biancheria non pulita,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative
+222,Biancheria non pulita,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+223,Cestino non svuotato,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative
+224,Sanitari da pulire,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative
+225,Igiene scarsa,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative
+226,Pulizia inadeguata,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative
+227,Residui in bagno,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative
+228,Bagni sporchi da pulire,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative
+229,Capelli per terra,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+230,Igiene scarsa,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+231,Sanitari da pulire,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative
+232,Pulizia inadeguata,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+233,Capelli per terra,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+234,Biancheria non pulita,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative
+235,Sanitari da pulire,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative
+236,Muffa nella doccia,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative
+237,Cestino non svuotato,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+238,Igiene scarsa,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+239,Pulizia inadeguata,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+240,Capelli per terra,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+241,Cestino non svuotato,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative
+242,Biancheria non pulita,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative
+243,Biancheria non pulita,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+244,Igiene scarsa,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+245,Biancheria non pulita,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative
+246,Residui in bagno,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+247,Sanitari da pulire,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+248,Cestino non svuotato,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative
+249,Capelli per terra,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative
+250,Sanitari da pulire,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative
+251,Bagni sporchi da pulire,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative
+252,Biancheria non pulita,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+253,Sanitari da pulire,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+254,Cattivo odore in bagno,"Asciugamani con aloni, lenzuola non ben pulite.",Housekeeping,negative
+255,Cattivo odore in bagno,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+256,Muffa nella doccia,"Asciugamani con aloni, lenzuola non ben pulite.",Housekeeping,negative
+257,Residui in bagno,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative
+258,Biancheria non pulita,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative
+259,Cestino non svuotato,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative
+260,Pulizia inadeguata,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+261,Cestino non svuotato,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative
+262,Camera da ripulire,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+263,Residui in bagno,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative
+264,Bagni sporchi da pulire,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+265,Cattivo odore in bagno,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative
+266,Cattivo odore in bagno,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative
+267,Cestino non svuotato,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative
+268,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+269,Proposte interessanti,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+270,Servizio rapido,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+271,Colazione varia,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive
+272,Proposte interessanti,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+273,Servizio rapido,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+274,Menu equilibrato,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive
+275,Buffet ricco,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive
+276,Menu equilibrato,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+277,Menu equilibrato,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+278,Ingredienti di qualità,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+279,Proposte interessanti,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive
+280,Menu equilibrato,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+281,Menu equilibrato,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+282,Piatti ben presentati,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+283,Piatti ben presentati,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive
+284,Menu equilibrato,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+285,Buffet ricco,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+286,Menu equilibrato,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive
+287,Piatti ben presentati,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+288,Piatti ben presentati,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+289,Ingredienti di qualità,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive
+290,Cena gustosa,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+291,Servizio rapido,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+292,Proposte interessanti,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+293,Servizio rapido,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+294,Buffet ricco,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive
+295,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+296,Ingredienti di qualità,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive
+297,Menu equilibrato,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+298,Colazione varia,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+299,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+300,Colazione varia,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive
+301,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+302,Colazione varia,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+303,Piatti ben presentati,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+304,Proposte interessanti,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive
+305,Buffet ricco,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+306,Buffet ricco,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+307,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+308,Colazione varia,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+309,Ingredienti di qualità,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+310,Proposte interessanti,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+311,Servizio rapido,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+312,Servizio rapido,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive
+313,Colazione varia,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+314,Colazione varia,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive
+315,Proposte interessanti,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+316,Menu equilibrato,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+317,Colazione varia,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+318,Proposte interessanti,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+319,Buffet ricco,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+320,Ingredienti di qualità,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+321,Proposte interessanti,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+322,Proposte interessanti,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+323,Cena gustosa,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+324,Colazione varia,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+325,Colazione varia,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive
+326,Buffet ricco,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+327,Cena gustosa,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive
+328,Colazione varia,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive
+329,Buffet ricco,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+330,Colazione varia,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive
+331,Servizio rapido,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive
+332,Servizio rapido,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+333,Cena gustosa,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive
+334,Buffet ricco,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive
+335,Sapore deludente,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+336,Servizio lento,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative
+337,Piatti freddi,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative
+338,Sapore deludente,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+339,Colazione scarsa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+340,Attesa tra le portate,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+341,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+342,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+343,Sapore deludente,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+344,Piatti freddi,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative
+345,Colazione scarsa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+346,Attesa tra le portate,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+347,Organizzazione approssimativa,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+348,Organizzazione approssimativa,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+349,Attesa tra le portate,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+350,Piatti freddi,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+351,Organizzazione approssimativa,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+352,Buffet poco fornito,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+353,Servizio lento,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+354,Servizio lento,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+355,Sapore deludente,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative
+356,Buffet poco fornito,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+357,Attesa tra le portate,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+358,Sapore deludente,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+359,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+360,Sapore deludente,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+361,Rifornimento tardivo,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+362,Attesa tra le portate,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+363,Colazione scarsa,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+364,Organizzazione approssimativa,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative
+365,Buffet poco fornito,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative
+366,Organizzazione approssimativa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+367,Organizzazione approssimativa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+368,Sapore deludente,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative
+369,Colazione scarsa,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative
+370,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+371,Rifornimento tardivo,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+372,Attesa tra le portate,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+373,Rifornimento tardivo,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+374,Buffet poco fornito,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+375,Buffet poco fornito,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+376,Colazione scarsa,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+377,Sapore deludente,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative
+378,Attesa tra le portate,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+379,Rifornimento tardivo,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+380,Organizzazione approssimativa,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+381,Organizzazione approssimativa,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative
+382,Organizzazione approssimativa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+383,Buffet poco fornito,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+384,Sapore deludente,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+385,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+386,Rifornimento tardivo,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+387,Piatti freddi,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+388,Servizio lento,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative
+389,Rifornimento tardivo,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+390,Buffet poco fornito,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+391,Sapore deludente,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+392,Rifornimento tardivo,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+393,Rifornimento tardivo,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+394,Servizio lento,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+395,Colazione scarsa,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+396,Servizio lento,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative
+397,Colazione scarsa,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative
+398,Sapore deludente,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+399,Servizio lento,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative
+400,Buffet poco fornito,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative

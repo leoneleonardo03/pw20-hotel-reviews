@@ -1,0 +1,19 @@
+{
+  "department": {
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "f1_by_class": {
+      "Food & Beverage": 1.0,
+      "Housekeeping": 1.0,
+      "Reception": 1.0
+    }
+  },
+  "sentiment": {
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "f1_by_class": {
+      "negative": 1.0,
+      "positive": 1.0
+    }
+  }
+}
