@@ -1,0 +1,401 @@
+id,title,body,department,sentiment,pred_department,pred_department_proba,pred_sentiment,pred_sentiment_proba
+1,Accoglienza cordiale,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive,Reception,0.830164660739094,positive,0.7500852989374078
+2,Gestione efficiente,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8440030817158248,positive,0.8293622324981426
+3,Informazioni chiare,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8615800905821068,positive,0.8387192003052861
+4,Accoglienza cordiale,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.8120752360631163,positive,0.8187471254288736
+5,Smistamento puntuale,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive,Reception,0.7913986877039445,positive,0.7390455657972281
+6,Registrazione veloce,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive,Reception,0.7823259262727221,positive,0.7322987451240792
+7,Check-in rapido,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive,Reception,0.8278232917709212,positive,0.7363441419436854
+8,Informazioni chiare,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8615800905821068,positive,0.8387192003052861
+9,Smistamento puntuale,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.8113805247747068,positive,0.8017956063129985
+10,Check-in rapido,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.848346699712435,positive,0.7939219941162563
+11,Informazioni chiare,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.8502219907906762,positive,0.823138795950616
+12,Smistamento puntuale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.820754384517353,positive,0.8212946501646672
+13,Informazioni chiare,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.8568699302345858,positive,0.810889740132825
+14,Gestione efficiente,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.8385888622169745,positive,0.8010317753960146
+15,Check-in rapido,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.839744914321839,positive,0.803358536563627
+16,Personale disponibile,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.7357352744865878,positive,0.7908148376075533
+17,Registrazione veloce,Consegna chiavi puntuale e spiegazioni utili sui servizi.,Reception,positive,Reception,0.7218459208229397,positive,0.7037325804802603
+18,Gestione efficiente,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8440030817158248,positive,0.8293622324981426
+19,Informazioni chiare,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.8431119447573778,positive,0.8078906883029102
+20,Cortesia al banco,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive,Reception,0.8712114661739447,positive,0.7277890609398018
+21,Accoglienza cordiale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.8582055943579221,positive,0.8320778386236573
+22,Accoglienza cordiale,Consegna chiavi puntuale e spiegazioni utili sui servizi.,Reception,positive,Reception,0.7375387533566261,positive,0.7008750219997512
+23,Cortesia al banco,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.894593891298811,positive,0.7895851692599304
+24,Gestione efficiente,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.8385888622169745,positive,0.8010317753960146
+25,Check-in rapido,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.8216247749011361,positive,0.8071295800189097
+26,Assistenza immediata,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.7995479812321686,positive,0.7769699034988781
+27,Accoglienza cordiale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.8582055943579221,positive,0.8320778386236573
+28,Accoglienza cordiale,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.8454495620659704,positive,0.8087866738758144
+29,Gestione efficiente,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.8385888622169745,positive,0.8010317753960146
+30,Cortesia al banco,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.894593891298811,positive,0.7895851692599304
+31,Informazioni chiare,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.8502219907906762,positive,0.823138795950616
+32,Accoglienza cordiale,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive,Reception,0.830164660739094,positive,0.7500852989374078
+33,Informazioni chiare,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.8431119447573778,positive,0.8078906883029102
+34,Gestione efficiente,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive,Reception,0.8219441867654564,positive,0.724554618115612
+35,Informazioni chiare,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.8431119447573778,positive,0.8078906883029102
+36,Accoglienza cordiale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.8582055943579221,positive,0.8320778386236573
+37,Gestione efficiente,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.8652395755298575,positive,0.8064958670187674
+38,Cortesia al banco,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8788031656167498,positive,0.8281766404813562
+39,Cortesia al banco,Consegna chiavi puntuale e spiegazioni utili sui servizi.,Reception,positive,Reception,0.7980966233465204,positive,0.688570030069689
+40,Informazioni chiare,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.8502219907906762,positive,0.823138795950616
+41,Gestione efficiente,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.8179091438782916,positive,0.80915957071291
+42,Accoglienza cordiale,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.8454495620659704,positive,0.8087866738758144
+43,Personale disponibile,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.7749126501021946,positive,0.7780208955887656
+44,Informazioni chiare,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8615800905821068,positive,0.8387192003052861
+45,Assistenza immediata,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.8150250107560757,positive,0.8009503610642585
+46,Gestione efficiente,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.8179091438782916,positive,0.80915957071291
+47,Smistamento puntuale,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8203009917001272,positive,0.8332031585381576
+48,Cortesia al banco,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.8873155318817676,positive,0.8013808995977815
+49,Check-in rapido,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8494736970802246,positive,0.830918542404071
+50,Check-in rapido,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.839744914321839,positive,0.803358536563627
+51,Cortesia al banco,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.8411851501409386,positive,0.771818922475932
+52,Gestione efficiente,Ricevimento veloce e indicazioni precise al momento dell'arrivo.,Reception,positive,Reception,0.8219441867654564,positive,0.724554618115612
+53,Informazioni chiare,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.8603351781086002,positive,0.8103425762681031
+54,Cortesia al banco,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8788031656167498,positive,0.8281766404813562
+55,Assistenza immediata,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.8150250107560757,positive,0.8009503610642585
+56,Assistenza immediata,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.811583365102984,positive,0.819080506970809
+57,Gestione efficiente,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8440030817158248,positive,0.8293622324981426
+58,Informazioni chiare,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.8502219907906762,positive,0.823138795950616
+59,Smistamento puntuale,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.8113805247747068,positive,0.8017956063129985
+60,Gestione efficiente,"Supporto proattivo e sorrisi, atmosfera professionale.",Reception,positive,Reception,0.8179091438782916,positive,0.80915957071291
+61,Registrazione veloce,"Attesa minima, ottima organizzazione del front office.",Reception,positive,Reception,0.818456073335276,positive,0.7993415818868562
+62,Registrazione veloce,Consegna chiavi puntuale e spiegazioni utili sui servizi.,Reception,positive,Reception,0.7218459208229397,positive,0.7037325804802603
+63,Informazioni chiare,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8615800905821068,positive,0.8387192003052861
+64,Smistamento puntuale,Documenti in ordine e cortesia al banco informazioni.,Reception,positive,Reception,0.820754384517353,positive,0.8212946501646672
+65,Accoglienza cordiale,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.8354693002524132,positive,0.8133855386059177
+66,Check-in rapido,"Risposte chiare su orari, late check-out e deposito bagagli.",Reception,positive,Reception,0.839744914321839,positive,0.803358536563627
+67,Accoglienza cordiale,La reception ha risolto subito un piccolo problema con la stanza.,Reception,positive,Reception,0.8415527099042264,positive,0.8377989516426418
+68,Accoglienza fredda,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8162345705380714,negative,0.8084336907979751
+69,Attesa eccessiva,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.757151283866688,negative,0.8345738375262945
+70,Code al banco,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative,Reception,0.8680387348536074,negative,0.7133924172465722
+71,Attesa eccessiva,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.757151283866688,negative,0.8345738375262945
+72,Front office impreparato,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.8506209997818022,negative,0.7935957558868183
+73,Gestione disorganizzata,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.8183978557496039,negative,0.8241710807889744
+74,Check-in lento,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative,Reception,0.8070931580814766,negative,0.7757712700844458
+75,Code al banco,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative,Reception,0.8134923045126252,negative,0.7811694225006016
+76,Gestione disorganizzata,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8304244185776113,negative,0.8376201008547682
+77,Errore nell'assegnazione,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative,Reception,0.8000973836630823,negative,0.7603366291049982
+78,Gestione disorganizzata,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative,Reception,0.8372997389733831,negative,0.7194673271551537
+79,Accoglienza fredda,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative,Reception,0.8255818898751298,negative,0.6790538515976319
+80,Check-in lento,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative,Reception,0.8070931580814766,negative,0.7757712700844458
+81,Gestione disorganizzata,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.8183978557496039,negative,0.8241710807889744
+82,Accoglienza fredda,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.8104910674737027,negative,0.7947923236761077
+83,Code al banco,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8626938963915636,negative,0.8341940907302047
+84,Gestione disorganizzata,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8304244185776113,negative,0.8376201008547682
+85,Informazioni confuse,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8550264871530029,negative,0.817636799297895
+86,Errore nell'assegnazione,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8019442241071297,negative,0.8374182260732955
+87,Accoglienza fredda,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.8104910674737027,negative,0.7947923236761077
+88,Check-in lento,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.8227925644588334,negative,0.7967719543363326
+89,Errore nell'assegnazione,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative,Reception,0.8140116286359631,negative,0.7200411780131162
+90,Check-in lento,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative,Reception,0.8194330103163455,negative,0.7319195973930541
+91,Errore nell'assegnazione,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8019442241071297,negative,0.8374182260732955
+92,Gestione disorganizzata,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8451978948653741,negative,0.8348040361277849
+93,Check-in lento,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8534361813869638,negative,0.8163556818759508
+94,Code al banco,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative,Reception,0.8585636965828309,negative,0.7479799744314692
+95,Front office impreparato,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8641167687221601,negative,0.8065889708919183
+96,Code al banco,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8626938963915636,negative,0.8341940907302047
+97,Accoglienza fredda,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8380491204086329,negative,0.8105345092710816
+98,Front office impreparato,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.8506209997818022,negative,0.7935957558868183
+99,Accoglienza fredda,Scarso coordinamento in reception e tempi dilatati.,Reception,negative,Reception,0.7065372112285112,negative,0.6994817243512744
+100,Attesa eccessiva,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8061501665847736,negative,0.8531972714716517
+101,Informazioni confuse,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative,Reception,0.799815033782056,negative,0.7678936187638752
+102,Gestione disorganizzata,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative,Reception,0.8372997389733831,negative,0.7194673271551537
+103,Errore nell'assegnazione,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative,Reception,0.8140116286359631,negative,0.7200411780131162
+104,Front office impreparato,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative,Reception,0.847991626032837,negative,0.7197883531166878
+105,Informazioni confuse,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8550264871530029,negative,0.817636799297895
+106,Code al banco,Scarso coordinamento in reception e tempi dilatati.,Reception,negative,Reception,0.7621377030363423,negative,0.7322390420750908
+107,Check-in lento,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.8227925644588334,negative,0.7967719543363326
+108,Informazioni confuse,Stanza assegnata non conforme e cambio tardivo.,Reception,negative,Reception,0.8171539761689471,negative,0.7971582367291823
+109,Informazioni confuse,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative,Reception,0.822689134575575,negative,0.7240582875623394
+110,Code al banco,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative,Reception,0.8134923045126252,negative,0.7811694225006016
+111,Check-in lento,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8534361813869638,negative,0.8163556818759508
+112,Code al banco,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative,Reception,0.8585636965828309,negative,0.7479799744314692
+113,Errore nell'assegnazione,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative,Reception,0.8000973836630823,negative,0.7603366291049982
+114,Informazioni confuse,Scarso coordinamento in reception e tempi dilatati.,Reception,negative,Reception,0.7140872139482599,negative,0.7006662009991191
+115,Front office impreparato,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8798195657041199,negative,0.8119498208809515
+116,Accoglienza fredda,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative,Reception,0.7890456723701396,negative,0.7725389888845959
+117,Front office impreparato,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8798195657041199,negative,0.8119498208809515
+118,Front office impreparato,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8641167687221601,negative,0.8065889708919183
+119,Attesa eccessiva,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8061501665847736,negative,0.8531972714716517
+120,Code al banco,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative,Reception,0.8585636965828309,negative,0.7479799744314692
+121,Attesa eccessiva,Scarso coordinamento in reception e tempi dilatati.,Reception,negative,Reception,0.6400905745604816,negative,0.7435356930627324
+122,Attesa eccessiva,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative,Reception,0.7866590785413654,negative,0.7301393395645916
+123,Front office impreparato,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8641167687221601,negative,0.8065889708919183
+124,Check-in lento,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative,Reception,0.8070931580814766,negative,0.7757712700844458
+125,Code al banco,Attesa prolungata al momento dell'arrivo nonostante la prenotazione.,Reception,negative,Reception,0.8585636965828309,negative,0.7479799744314692
+126,Attesa eccessiva,"Coda lunga al banco, gestione poco efficace delle priorità.",Reception,negative,Reception,0.7535840178611177,negative,0.8087026209765278
+127,Errore nell'assegnazione,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8019442241071297,negative,0.8374182260732955
+128,Code al banco,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8801812656921416,negative,0.83576628968557
+129,Informazioni confuse,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8550264871530029,negative,0.817636799297895
+130,Front office impreparato,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8798195657041199,negative,0.8119498208809515
+131,Attesa eccessiva,Documento richiesto due volte e indicazioni incoerenti.,Reception,negative,Reception,0.8061501665847736,negative,0.8531972714716517
+132,Gestione disorganizzata,Difficoltà a ottenere risposte chiare su servizi e orari.,Reception,negative,Reception,0.8372997389733831,negative,0.7194673271551537
+133,Informazioni confuse,Poca attenzione al cliente e toni sbrigativi.,Reception,negative,Reception,0.8293689157697397,negative,0.8110886632239861
+134,Biancheria in ordine,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8098860065002753,positive,0.8310560112673193
+135,Biancheria in ordine,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8691794052267883,positive,0.8465602469566537
+136,Camera pulita,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8865768228324666,positive,0.8104622050277979
+137,Igiene curata,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8412826572566342,positive,0.797578531709631
+138,Superfici brillanti,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.798238032618958,positive,0.78827768032532
+139,Bagno impeccabile,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8660021286096176,positive,0.8137463107491856
+140,Superfici brillanti,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8431904308793379,positive,0.7985698303013385
+141,Pulizie puntuali,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8276228835701976,positive,0.8149195626565957
+142,Camera pulita,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8394630594870238,positive,0.8057928669245306
+143,Stanza profumata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8155176086902628,positive,0.8252982001347459
+144,Stanza profumata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8155176086902628,positive,0.8252982001347459
+145,Bagno impeccabile,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8660021286096176,positive,0.8137463107491856
+146,Igiene curata,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive,Housekeeping,0.8029359393701124,positive,0.7716148043980426
+147,Igiene curata,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8620056312572444,positive,0.8107997396368704
+148,Camera pulita,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive,Housekeeping,0.8097037099309043,positive,0.7080828080229183
+149,Riassetto accurato,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8675375104860452,positive,0.8300054721493718
+150,Camera pulita,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8662743214861072,positive,0.8173918902793906
+151,Bagno impeccabile,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8873411218239854,positive,0.8403772933898533
+152,Pulizie puntuali,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8793996843110515,positive,0.8231283882486276
+153,Biancheria in ordine,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8356758011135559,positive,0.8363903732193695
+154,Biancheria in ordine,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8507704858218327,positive,0.8577282896101768
+155,Biancheria in ordine,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive,Housekeeping,0.7996975903955766,positive,0.7728317561014705
+156,Igiene curata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8211696040818188,positive,0.8119903234120928
+157,Biancheria in ordine,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8507704858218327,positive,0.8577282896101768
+158,Igiene curata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8492135888469176,positive,0.8172833872599384
+159,Camera pulita,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8662743214861072,positive,0.8173918902793906
+160,Biancheria in ordine,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8098860065002753,positive,0.8310560112673193
+161,Riassetto accurato,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive,Housekeeping,0.7946767527032222,positive,0.7804615301967143
+162,Igiene curata,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive,Housekeeping,0.7876631473699216,positive,0.710236470329448
+163,Riassetto accurato,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8156550337412574,positive,0.8036076088095533
+164,Stanza profumata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8155176086902628,positive,0.8252982001347459
+165,Pulizie puntuali,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive,Housekeeping,0.8072301129741319,positive,0.722314582597912
+166,Stanza profumata,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8155176086902628,positive,0.8252982001347459
+167,Riassetto accurato,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8675375104860452,positive,0.8300054721493718
+168,Camera pulita,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8394630594870238,positive,0.8057928669245306
+169,Biancheria in ordine,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8691794052267883,positive,0.8465602469566537
+170,Igiene curata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8492135888469176,positive,0.8172833872599384
+171,Stanza profumata,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8462209782194937,positive,0.8263894535966742
+172,Riassetto accurato,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8675375104860452,positive,0.8300054721493718
+173,Igiene curata,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive,Housekeeping,0.8029359393701124,positive,0.7716148043980426
+174,Stanza profumata,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8462209782194937,positive,0.8263894535966742
+175,Bagno impeccabile,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8873411218239854,positive,0.8403772933898533
+176,Stanza profumata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8662680552702814,positive,0.8527167408783547
+177,Camera pulita,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive,Housekeeping,0.8097037099309043,positive,0.7080828080229183
+178,Stanza profumata,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive,Housekeeping,0.8036307654309246,positive,0.7488776770142054
+179,Biancheria in ordine,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8356758011135559,positive,0.8363903732193695
+180,Stanza profumata,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8738091908171811,positive,0.8372200179728985
+181,Biancheria in ordine,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive,Housekeeping,0.7996975903955766,positive,0.7728317561014705
+182,Pulizie puntuali,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive,Housekeeping,0.8116056434977764,positive,0.7819156923917914
+183,Stanza profumata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8662680552702814,positive,0.8527167408783547
+184,Igiene curata,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive,Housekeeping,0.7876631473699216,positive,0.710236470329448
+185,Riassetto accurato,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8156550337412574,positive,0.8036076088095533
+186,Stanza profumata,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8662680552702814,positive,0.8527167408783547
+187,Bagno impeccabile,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive,Housekeeping,0.8332588786694898,positive,0.7790320423611794
+188,Camera pulita,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8865768228324666,positive,0.8104622050277979
+189,Superfici brillanti,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive,Housekeeping,0.7632062858057203,positive,0.7526118836813861
+190,Camera pulita,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8865768228324666,positive,0.8104622050277979
+191,Riassetto accurato,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8156550337412574,positive,0.8036076088095533
+192,Stanza profumata,Riassetto quotidiano con attenzione ai dettagli della camera.,Housekeeping,positive,Housekeeping,0.8462209782194937,positive,0.8263894535966742
+193,Bagno impeccabile,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8873411218239854,positive,0.8403772933898533
+194,Superfici brillanti,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8216514060909131,positive,0.8144839105750513
+195,Camera pulita,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8865768228324666,positive,0.8104622050277979
+196,Biancheria in ordine,Doccia e sanitari perfettamente igienizzati.,Housekeeping,positive,Housekeeping,0.7996975903955766,positive,0.7728317561014705
+197,Pulizie puntuali,Pulizie svolte con cura e orari rispettati.,Housekeeping,positive,Housekeeping,0.8459664648798386,positive,0.8167065028908262
+198,Camera pulita,Pavimenti puliti e superfici ordinate senza tracce di polvere.,Housekeeping,positive,Housekeeping,0.8129600192397294,positive,0.7663993730771048
+199,Pulizie puntuali,"Lenzuola fresche, biancheria profumata e comodini puliti.",Housekeeping,positive,Housekeeping,0.8276228835701976,positive,0.8149195626565957
+200,Pulizie puntuali,Bagno impeccabile e asciugamani ben piegati ogni mattina.,Housekeeping,positive,Housekeeping,0.8793996843110515,positive,0.8231283882486276
+201,Biancheria non pulita,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8586373469777291,negative,0.8235250762619806
+202,Bagni sporchi da pulire,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8528305773263728,negative,0.8320475397841612
+203,Camera da ripulire,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8331928385136559,negative,0.8128682184425018
+204,Cestino non svuotato,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative,Housekeeping,0.8346988443077853,negative,0.764073409306753
+205,Igiene scarsa,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative,Housekeeping,0.7475338123353327,negative,0.7912095951994905
+206,Sanitari da pulire,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative,Housekeeping,0.8108638539583575,negative,0.8112345435870097
+207,Camera da ripulire,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative,Housekeeping,0.7673896474419994,negative,0.7741649114319122
+208,Residui in bagno,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.8207071907743151,negative,0.8179667685314178
+209,Bagni sporchi da pulire,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative,Housekeeping,0.7874988696783678,negative,0.8111053437342168
+210,Igiene scarsa,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.7823800905268837,negative,0.8094842759067915
+211,Cestino non svuotato,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8689423548268985,negative,0.8671201013127606
+212,Biancheria non pulita,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative,Housekeeping,0.783368631488657,negative,0.7894559571847123
+213,Pulizia inadeguata,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.7940214549535912,negative,0.8106456786955752
+214,Bagni sporchi da pulire,"Asciugamani con aloni, lenzuola non ben pulite.",Housekeeping,negative,Housekeeping,0.7596693108389101,negative,0.696202615454409
+215,Camera da ripulire,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8331928385136559,negative,0.8128682184425018
+216,Cattivo odore in bagno,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8442548029379534,negative,0.8166248895188295
+217,Biancheria non pulita,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8465545871539211,negative,0.8346060934092441
+218,Camera da ripulire,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative,Housekeeping,0.8038627836992417,negative,0.7605564047190765
+219,Cestino non svuotato,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8689423548268985,negative,0.8671201013127606
+220,Sanitari da pulire,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8754800566797657,negative,0.8341757876799514
+221,Biancheria non pulita,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative,Housekeeping,0.816344803794938,negative,0.7228608140988535
+222,Biancheria non pulita,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8586373469777291,negative,0.8235250762619806
+223,Cestino non svuotato,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative,Housekeeping,0.8287412732355224,negative,0.8507346922113526
+224,Sanitari da pulire,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative,Housekeeping,0.8155312399728725,negative,0.8111055565693275
+225,Igiene scarsa,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative,Housekeeping,0.7745771048917222,negative,0.7652671828447436
+226,Pulizia inadeguata,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative,Housekeeping,0.7022033531806743,negative,0.6971215340909103
+227,Residui in bagno,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative,Housekeeping,0.7473221000579071,negative,0.7110225279988558
+228,Bagni sporchi da pulire,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative,Housekeeping,0.811977225880187,negative,0.7387353694142846
+229,Capelli per terra,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.8017115706643331,negative,0.8178739937548227
+230,Igiene scarsa,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8126473264977366,negative,0.8087732593996025
+231,Sanitari da pulire,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative,Housekeeping,0.8155312399728725,negative,0.8111055565693275
+232,Pulizia inadeguata,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.7940214549535912,negative,0.8106456786955752
+233,Capelli per terra,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8249580449614412,negative,0.8358826587465513
+234,Biancheria non pulita,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative,Housekeeping,0.8273694725368717,negative,0.7874016060886615
+235,Sanitari da pulire,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative,Housekeeping,0.8338079930879055,negative,0.788630369423436
+236,Muffa nella doccia,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative,Housekeeping,0.7474515424574683,negative,0.7442696776804332
+237,Cestino non svuotato,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8689423548268985,negative,0.8671201013127606
+238,Igiene scarsa,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.7823800905268837,negative,0.8094842759067915
+239,Pulizia inadeguata,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8224641023759827,negative,0.8100233637156
+240,Capelli per terra,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8345366189571619,negative,0.8287052081383368
+241,Cestino non svuotato,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative,Housekeeping,0.8346988443077853,negative,0.764073409306753
+242,Biancheria non pulita,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative,Housekeeping,0.8011169127838202,negative,0.8112256359835902
+243,Biancheria non pulita,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.8191722423828607,negative,0.8161097196385942
+244,Igiene scarsa,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.7823800905268837,negative,0.8094842759067915
+245,Biancheria non pulita,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative,Housekeeping,0.8011169127838202,negative,0.8112256359835902
+246,Residui in bagno,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8322020444473601,negative,0.8222224893760706
+247,Sanitari da pulire,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.8421060903950539,negative,0.8265014478840408
+248,Cestino non svuotato,Cestino non svuotato e lavandino non igienizzato a dovere.,Housekeeping,negative,Housekeeping,0.7432452655170553,negative,0.7901457441265607
+249,Capelli per terra,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative,Housekeeping,0.725450565450926,negative,0.7256755897154377
+250,Sanitari da pulire,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative,Housekeeping,0.8155312399728725,negative,0.8111055565693275
+251,Bagni sporchi da pulire,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative,Housekeeping,0.7547919759531413,negative,0.7351392031580515
+252,Biancheria non pulita,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8465545871539211,negative,0.8346060934092441
+253,Sanitari da pulire,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8754800566797657,negative,0.8341757876799514
+254,Cattivo odore in bagno,"Asciugamani con aloni, lenzuola non ben pulite.",Housekeeping,negative,Housekeeping,0.8093825359092791,negative,0.7169796816634271
+255,Cattivo odore in bagno,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.861361934335498,negative,0.8450064994106485
+256,Muffa nella doccia,"Asciugamani con aloni, lenzuola non ben pulite.",Housekeeping,negative,Housekeeping,0.6934594007183686,negative,0.6024322808116136
+257,Residui in bagno,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative,Housekeeping,0.8144015402998036,negative,0.7158053746692037
+258,Biancheria non pulita,Macchie sui sanitari e odore sgradevole all'ingresso.,Housekeeping,negative,Housekeeping,0.8011169127838202,negative,0.8112256359835902
+259,Cestino non svuotato,"Residui visibili dopo le pulizie, cattivo odore persistente.",Housekeeping,negative,Housekeeping,0.8679135224263425,negative,0.8545260418716787
+260,Pulizia inadeguata,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8118557546709048,negative,0.8177618949453266
+261,Cestino non svuotato,"Doccia con calcare, scarico lento e aloni sul box.",Housekeeping,negative,Housekeeping,0.7633734898757414,negative,0.7559951246841967
+262,Camera da ripulire,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8331928385136559,negative,0.8128682184425018
+263,Residui in bagno,"Capelli e peli per terra in bagno, asciugamani sporchi, serve pulizia.",Housekeeping,negative,Housekeeping,0.7910371749184236,negative,0.762143242194803
+264,Bagni sporchi da pulire,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8496309086504854,negative,0.8413823427857592
+265,Cattivo odore in bagno,Piastrelle con macchie e muffa nelle fughe della doccia.,Housekeeping,negative,Housekeeping,0.8457930913850157,negative,0.7496602070915003
+266,Cattivo odore in bagno,"Water non perfettamente pulito, presenza di capelli attorno.",Housekeeping,negative,Housekeeping,0.8514158621612492,negative,0.841120916352433
+267,Cestino non svuotato,Pavimento appiccicoso vicino al bagno e polvere sui comodini.,Housekeeping,negative,Housekeeping,0.8689423548268985,negative,0.8671201013127606
+268,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8891728377561325,positive,0.8471174911390795
+269,Proposte interessanti,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8453086272864868,positive,0.8208092686625352
+270,Servizio rapido,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.827600980948689,positive,0.8077776490862378
+271,Colazione varia,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive,Food & Beverage,0.8376107958357661,positive,0.779105753577749
+272,Proposte interessanti,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8453086272864868,positive,0.8208092686625352
+273,Servizio rapido,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.827600980948689,positive,0.8077776490862378
+274,Menu equilibrato,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive,Food & Beverage,0.812280248627087,positive,0.7592017651064614
+275,Buffet ricco,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive,Food & Beverage,0.8214848284699305,positive,0.7442425857864226
+276,Menu equilibrato,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8286541384608429,positive,0.7908012902250731
+277,Menu equilibrato,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.8257546376167534,positive,0.7982048311967764
+278,Ingredienti di qualità,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8534584932067409,positive,0.8363337126364068
+279,Proposte interessanti,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive,Food & Beverage,0.8197744978273973,positive,0.8260851565385874
+280,Menu equilibrato,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8286541384608429,positive,0.7908012902250731
+281,Menu equilibrato,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8572394677273418,positive,0.8211056733059243
+282,Piatti ben presentati,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8090440684564616,positive,0.8024043383934306
+283,Piatti ben presentati,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive,Food & Beverage,0.7570331077792134,positive,0.7891712422794016
+284,Menu equilibrato,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.8257546376167534,positive,0.7982048311967764
+285,Buffet ricco,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.8063298838678039,positive,0.8123692882794548
+286,Menu equilibrato,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive,Food & Beverage,0.812280248627087,positive,0.7592017651064614
+287,Piatti ben presentati,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8090440684564616,positive,0.8024043383934306
+288,Piatti ben presentati,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.7762260869777609,positive,0.8191924947239214
+289,Ingredienti di qualità,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive,Food & Beverage,0.7933730996041787,positive,0.8168750333906791
+290,Cena gustosa,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.7927667952478074,positive,0.7904843530186568
+291,Servizio rapido,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.834476373302271,positive,0.7997417750835495
+292,Proposte interessanti,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.8470814666988279,positive,0.8253251845041906
+293,Servizio rapido,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.827600980948689,positive,0.8077776490862378
+294,Buffet ricco,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive,Food & Beverage,0.8214848284699305,positive,0.7442425857864226
+295,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8891728377561325,positive,0.8471174911390795
+296,Ingredienti di qualità,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive,Food & Beverage,0.7933730996041787,positive,0.8168750333906791
+297,Menu equilibrato,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8572394677273418,positive,0.8211056733059243
+298,Colazione varia,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8435191402976866,positive,0.8086792350459805
+299,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8891728377561325,positive,0.8471174911390795
+300,Colazione varia,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive,Food & Beverage,0.8228993986843907,positive,0.8159449364343294
+301,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8891728377561325,positive,0.8471174911390795
+302,Colazione varia,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.815610630644548,positive,0.8340112574043713
+303,Piatti ben presentati,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8405603301496337,positive,0.8190392585460807
+304,Proposte interessanti,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive,Food & Beverage,0.8197744978273973,positive,0.8260851565385874
+305,Buffet ricco,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8798955584413306,positive,0.8084354201104933
+306,Buffet ricco,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.8063298838678039,positive,0.8123692882794548
+307,Proposte interessanti,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8891728377561325,positive,0.8471174911390795
+308,Colazione varia,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8841003242840295,positive,0.8306511284177232
+309,Ingredienti di qualità,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.8158227683786423,positive,0.8113332883725592
+310,Proposte interessanti,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.8470814666988279,positive,0.8253251845041906
+311,Servizio rapido,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8639009891350479,positive,0.8221886264612958
+312,Servizio rapido,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive,Food & Beverage,0.7868347202531829,positive,0.796083827814222
+313,Colazione varia,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8841003242840295,positive,0.8306511284177232
+314,Colazione varia,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive,Food & Beverage,0.8376107958357661,positive,0.779105753577749
+315,Proposte interessanti,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8453086272864868,positive,0.8208092686625352
+316,Menu equilibrato,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8286541384608429,positive,0.7908012902250731
+317,Colazione varia,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.815610630644548,positive,0.8340112574043713
+318,Proposte interessanti,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.8127374131255412,positive,0.844787934109684
+319,Buffet ricco,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8798955584413306,positive,0.8084354201104933
+320,Ingredienti di qualità,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.7843665580127559,positive,0.8228349400830257
+321,Proposte interessanti,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.8127374131255412,positive,0.844787934109684
+322,Proposte interessanti,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.8127374131255412,positive,0.844787934109684
+323,Cena gustosa,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.828235110141301,positive,0.8116127612874611
+324,Colazione varia,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.8449804684929237,positive,0.8165663369028033
+325,Colazione varia,Qualità costante e cura del dettaglio nella presentazione.,Food & Beverage,positive,Food & Beverage,0.815610630644548,positive,0.8340112574043713
+326,Buffet ricco,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.8404228627714728,positive,0.7941151379474566
+327,Cena gustosa,Caffetteria di buon livello e varietà di torte.,Food & Beverage,positive,Food & Beverage,0.8034817657332454,positive,0.7978870389893962
+328,Colazione varia,Frutta fresca e buona scelta di dolce e salato al buffet.,Food & Beverage,positive,Food & Beverage,0.8376107958357661,positive,0.779105753577749
+329,Buffet ricco,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.8392616289014112,positive,0.7938918955457428
+330,Colazione varia,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive,Food & Beverage,0.8228993986843907,positive,0.8159449364343294
+331,Servizio rapido,Portate saporite servite nei tempi giusti e personale attento.,Food & Beverage,positive,Food & Beverage,0.834476373302271,positive,0.7997417750835495
+332,Servizio rapido,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8639009891350479,positive,0.8221886264612958
+333,Cena gustosa,Secondi ben cotti e contorni gustosi.,Food & Beverage,positive,Food & Beverage,0.7471455215492427,positive,0.7877461053483159
+334,Buffet ricco,"Pane caldo, selezione di formaggi e succhi naturali.",Food & Beverage,positive,Food & Beverage,0.8798955584413306,positive,0.8084354201104933
+335,Sapore deludente,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8491766463330405,negative,0.8638983856581148
+336,Servizio lento,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative,Food & Beverage,0.7361495681568233,negative,0.7534158078478288
+337,Piatti freddi,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative,Food & Beverage,0.7265267731454651,negative,0.7404305138006255
+338,Sapore deludente,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.851745669753914,negative,0.8007448954140628
+339,Colazione scarsa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8516830827946664,negative,0.8480453193382049
+340,Attesa tra le portate,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.8354604629746192,negative,0.8485907925055788
+341,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8413735691261418,negative,0.8084515351575361
+342,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8413735691261418,negative,0.8084515351575361
+343,Sapore deludente,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.830488338820587,negative,0.8508112048481058
+344,Piatti freddi,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative,Food & Beverage,0.7168592322208278,negative,0.7244408649792153
+345,Colazione scarsa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8516830827946664,negative,0.8480453193382049
+346,Attesa tra le portate,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8585640365652327,negative,0.8572797343032423
+347,Organizzazione approssimativa,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8398194108047631,negative,0.7726637477789509
+348,Organizzazione approssimativa,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8398194108047631,negative,0.7726637477789509
+349,Attesa tra le portate,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.8354604629746192,negative,0.8485907925055788
+350,Piatti freddi,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.7773928972458837,negative,0.8032666127537136
+351,Organizzazione approssimativa,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.803918526038457,negative,0.8331403638509609
+352,Buffet poco fornito,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8365110301895841,negative,0.8416400044900343
+353,Servizio lento,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.7711812940838594,negative,0.8298302602101673
+354,Servizio lento,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8176138509302957,negative,0.8436596857218676
+355,Sapore deludente,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative,Food & Beverage,0.7301796665676209,negative,0.7486526216074382
+356,Buffet poco fornito,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.8102579122059469,negative,0.8320799423238711
+357,Attesa tra le portate,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8585640365652327,negative,0.8572797343032423
+358,Sapore deludente,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8491766463330405,negative,0.8638983856581148
+359,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8413735691261418,negative,0.8084515351575361
+360,Sapore deludente,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.8100654671611831,negative,0.8364376479749454
+361,Rifornimento tardivo,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.7893951656226585,negative,0.8495374123854098
+362,Attesa tra le portate,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8496768513110402,negative,0.8613071123620022
+363,Colazione scarsa,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.8024729092015305,negative,0.8168050985722344
+364,Organizzazione approssimativa,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative,Food & Beverage,0.7344598359174966,negative,0.7454901044458577
+365,Buffet poco fornito,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative,Food & Beverage,0.7776682784957369,negative,0.7724778475029371
+366,Organizzazione approssimativa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8313425636635049,negative,0.8442004444123185
+367,Organizzazione approssimativa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8313425636635049,negative,0.8442004444123185
+368,Sapore deludente,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative,Food & Beverage,0.7301796665676209,negative,0.7486526216074382
+369,Colazione scarsa,Dolci poco freschi e sapore sotto le attese.,Food & Beverage,negative,Food & Beverage,0.7513586962965683,negative,0.7353007468398005
+370,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8413735691261418,negative,0.8084515351575361
+371,Rifornimento tardivo,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8199931659199097,negative,0.8636074218830007
+372,Attesa tra le portate,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.8354604629746192,negative,0.8485907925055788
+373,Rifornimento tardivo,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8199931659199097,negative,0.8636074218830007
+374,Buffet poco fornito,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8365110301895841,negative,0.8416400044900343
+375,Buffet poco fornito,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.8102579122059469,negative,0.8320799423238711
+376,Colazione scarsa,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8622683580768986,negative,0.7837119954634798
+377,Sapore deludente,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative,Food & Beverage,0.7583086332656529,negative,0.777376855352945
+378,Attesa tra le portate,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8585640365652327,negative,0.8572797343032423
+379,Rifornimento tardivo,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8513026210888154,negative,0.8767712873021137
+380,Organizzazione approssimativa,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.7727043535590651,negative,0.8091949289771857
+381,Organizzazione approssimativa,"Servizio distratto, tavolo non sparecchiato a lungo.",Food & Beverage,negative,Food & Beverage,0.7727043535590651,negative,0.8091949289771857
+382,Organizzazione approssimativa,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8313425636635049,negative,0.8442004444123185
+383,Buffet poco fornito,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8585251908710994,negative,0.8536366948473988
+384,Sapore deludente,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8491766463330405,negative,0.8638983856581148
+385,Rifornimento tardivo,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8413735691261418,negative,0.8084515351575361
+386,Rifornimento tardivo,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8513026210888154,negative,0.8767712873021137
+387,Piatti freddi,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.7948924581493633,negative,0.8139684495386341
+388,Servizio lento,Portate arrivate tiepide e non ben condite.,Food & Beverage,negative,Food & Beverage,0.7494801486368621,negative,0.7677088793052029
+389,Rifornimento tardivo,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8199931659199097,negative,0.8636074218830007
+390,Buffet poco fornito,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8585251908710994,negative,0.8536366948473988
+391,Sapore deludente,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.851745669753914,negative,0.8007448954140628
+392,Rifornimento tardivo,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8513026210888154,negative,0.8767712873021137
+393,Rifornimento tardivo,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8513026210888154,negative,0.8767712873021137
+394,Servizio lento,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8383285033977798,negative,0.8610893515195353
+395,Colazione scarsa,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.817292374854826,negative,0.8172179856564992
+396,Servizio lento,Attesa eccessiva tra una portata e l'altra al ristorante.,Food & Beverage,negative,Food & Beverage,0.8383285033977798,negative,0.8610893515195353
+397,Colazione scarsa,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8622683580768986,negative,0.7837119954634798
+398,Sapore deludente,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.830488338820587,negative,0.8508112048481058
+399,Servizio lento,Caffè annacquato e scarsa attenzione alle richieste.,Food & Beverage,negative,Food & Beverage,0.8176138509302957,negative,0.8436596857218676
+400,Buffet poco fornito,Poche opzioni al buffet e tempi di rifornimento lunghi.,Food & Beverage,negative,Food & Beverage,0.8523985011411559,negative,0.7920698077769506
